@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    background-color: #fffafb;
+    color: #2b2d42;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-brand {
+    font-family: 'Papyrus', fantasy, cursive;
+  }
+}
+
+/* Custom subtle scrollbar for mobile-first boutique look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fffafb;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #f9d6d5;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #fb6f92;
+}
